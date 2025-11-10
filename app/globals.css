@@ -1,0 +1,232 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #1F1F1F;
+  }
+  
+  body {
+    background-color: #000000;
+    color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  /* Mobile-First Responsive Utilities */
+  .container-custom {
+    @apply w-full mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+
+  .section-padding {
+    @apply py-12 sm:py-16 md:py-20 lg:py-24;
+  }
+
+  /* Rounded Design System - Smooth & Modern */
+  /* Small elements (buttons, inputs): rounded-xl (12px) */
+  /* Medium elements (cards): rounded-2xl (16px) */
+  /* Large elements (modals, sections): rounded-3xl (24px) */
+
+  /* Premium Gradient Text */
+  .text-gradient {
+    background: linear-gradient(135deg, #14B8A6 0%, #2DD4BF 50%, #5EEAD4 100%);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientShift 8s ease infinite;
+  }
+
+  .text-gradient-premium {
+    background: linear-gradient(135deg, #0D9488 0%, #14B8A6 25%, #2DD4BF 50%, #5EEAD4 75%, #99F6E4 100%);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientShift 10s ease infinite;
+  }
+
+  /* Premium Glows */
+  .glow-primary {
+    text-shadow: 0 0 30px rgba(20, 184, 166, 0.6), 0 0 60px rgba(20, 184, 166, 0.3);
+  }
+
+  .glow-primary-strong {
+    text-shadow: 0 0 40px rgba(20, 184, 166, 0.8), 0 0 80px rgba(20, 184, 166, 0.4), 0 0 120px rgba(20, 184, 166, 0.2);
+  }
+
+  .card-glow {
+    box-shadow: 0 0 40px rgba(20, 184, 166, 0.1), 0 10px 50px rgba(0, 0, 0, 0.3);
+  }
+
+  .card-glow-hover {
+    box-shadow: 0 0 60px rgba(20, 184, 166, 0.25), 0 20px 60px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Shiny Border Effect */
+  .shiny-border {
+    position: relative;
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.1) 0%, rgba(45, 212, 191, 0.1) 100%);
+    border: 1px solid transparent;
+  }
+
+  .shiny-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, #14B8A6, #2DD4BF, #5EEAD4, #14B8A6);
+    background-size: 300% 300%;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: shimmer 3s linear infinite;
+    pointer-events: none;
+  }
+
+  /* Glass Morphism */
+  .glass-effect {
+    background: rgba(20, 184, 166, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(20, 184, 166, 0.1);
+  }
+
+  .glass-effect-strong {
+    background: rgba(20, 184, 166, 0.1);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(20, 184, 166, 0.2);
+  }
+
+  /* Premium Button Gradient */
+  .btn-gradient {
+    background: linear-gradient(135deg, #14B8A6 0%, #2DD4BF 100%);
+    background-size: 200% 200%;
+    transition: all 0.3s ease;
+  }
+
+  .btn-gradient:hover {
+    background-position: 100% 0;
+    box-shadow: 0 10px 40px rgba(20, 184, 166, 0.4);
+  }
+
+  .btn-gradient-premium {
+    background: linear-gradient(135deg, #0D9488 0%, #14B8A6 25%, #2DD4BF 75%, #5EEAD4 100%);
+    background-size: 300% 300%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-gradient-premium::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+  }
+
+  .btn-gradient-premium:hover::before {
+    left: 100%;
+  }
+
+  /* Animated Background Gradient */
+  .bg-gradient-animated {
+    background: linear-gradient(135deg, #000000 0%, #0a0a0a 50%, #000000 100%);
+    background-size: 200% 200%;
+    animation: gradientShift 15s ease infinite;
+  }
+
+  .bg-gradient-mesh {
+    background: 
+      radial-gradient(at 0% 0%, rgba(20, 184, 166, 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(45, 212, 191, 0.08) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(20, 184, 166, 0.1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(45, 212, 191, 0.08) 0px, transparent 50%),
+      #000000;
+  }
+
+  .section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .section-padding {
+      padding-top: 8rem;
+      padding-bottom: 8rem;
+    }
+  }
+
+  .container-custom {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .container-custom {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    .container-custom {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+}
+
+/* Premium Keyframe Animations */
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
