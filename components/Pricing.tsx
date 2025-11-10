@@ -74,7 +74,7 @@ export default function Pricing() {
             Simple, <span className="text-gradient">Transparent Pricing</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-            Choose the plan that fits your executive team's needs
+            Choose the plan that fits your executive team&apos;s needs
           </p>
         </motion.div>
 

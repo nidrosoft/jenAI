@@ -80,7 +80,7 @@ export default function SocialProof() {
 
                 {/* Quote */}
                 <p className="text-gray-300 mb-6 leading-relaxed italic">
-                  "{testimonial.quote}"
+                  &ldquo;{testimonial.quote}&rdquo;
                 </p>
 
                 {/* Metrics Badge */}

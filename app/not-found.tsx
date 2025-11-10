@@ -15,7 +15,7 @@ export default function NotFound() {
         {/* Message */}
         <h2 className="text-4xl md:text-5xl font-bold mb-4">Page Not Found</h2>
         <p className="text-xl text-gray-400 mb-12">
-          Oops! The page you're looking for doesn't exist or has been moved.
+          Oops! The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
 
         {/* Action Buttons */}

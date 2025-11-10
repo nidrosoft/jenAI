@@ -257,10 +257,10 @@ export default function WaitlistModal({ isOpen, onClose }: WaitlistModalProps) {
                         </motion.svg>
                       </motion.div>
                       <h3 className="text-2xl font-bold mb-2 text-gradient-premium">
-                        You're on the list!
+                        You&apos;re on the list!
                       </h3>
                       <p className="text-gray-400">
-                        We'll notify you as soon as we launch. Get ready for something amazing!
+                        We&apos;ll notify you as soon as we launch. Get ready for something amazing!
                       </p>
                     </motion.div>
                   )}

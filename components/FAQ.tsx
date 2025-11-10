@@ -123,7 +123,7 @@ export default function FAQ() {
             <span className="text-gradient">Questions</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto">
-            Everything you need to know about JeniferAI. Can't find what you're looking for?{' '}
+            Everything you need to know about JeniferAI. Can&apos;t find what you&apos;re looking for?{' '}
             <a href="mailto:hello@jeniferai.com" className="text-primary hover:underline">
               Contact our team
             </a>

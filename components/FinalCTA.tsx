@@ -53,7 +53,7 @@ export default function FinalCTA() {
               Have questions? <a href="mailto:hello@jeniferai.com" className="text-primary hover:underline">hello@jeniferai.com</a>
             </p>
             <p className="text-sm text-gray-500">
-              We're currently in private beta with select executive teams
+              We&apos;re currently in private beta with select executive teams
             </p>
           </div>
 
